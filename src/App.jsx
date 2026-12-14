@@ -217,12 +217,12 @@ function App() {
   <tr>
     <td style="padding-bottom: 5px;">
       <a href="https://www.525rosario.com/" target="_blank" style="text-decoration: none;">
-        <img src="https://images.squarespace-cdn.com/content/v1/66e7ad88c261d32ef5a7004f/beaf6fdd-bfb8-4b8d-b571-12ee5fb735ea/525-Rosario-Logo-Black.png?format=2500w" 
-             alt="525ROSARIO" 
-             border="0" 
+        <img src="https://images.squarespace-cdn.com/content/v1/66e7ad88c261d32ef5a7004f/beaf6fdd-bfb8-4b8d-b571-12ee5fb735ea/525-Rosario-Logo-Black.png"
+             alt="525ROSARIO"
+             border="0"
              width="130"
-             height="30"
-             style="width: 130px; height: 30px; display: block;">
+             height="20"
+             style="width: 130px; height: 20px; display: block;">
       </a>
     </td>
   </tr>
